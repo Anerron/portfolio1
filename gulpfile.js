@@ -35,8 +35,8 @@ gulp.task('styles', function() {
 });
 
 gulp.task("watch", function() {
-    gulp.watch("src/sass/*.+(sass|scss|css)", gulp.parallel("styles"));
-    gulp.watch("src/*.html").on("change", gulp.parallel('html')); // Исправлено здесь
+    gulp.watch("src/sass/**/*.+(sass|scss|css)").on("change", gulp.parallel("styles"));
+    gulp.watch("src/*.html").on("change", gulp.parallel('html'));
     gulp.watch("src/js/**/*.js").on("change", gulp.parallel('scripts'));
     gulp.watch("src/icons/**/*").on("change", gulp.parallel('icons'));
     gulp.watch("src/img/**/*").on("change", gulp.parallel('images'));

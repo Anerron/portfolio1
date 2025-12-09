@@ -1,0 +1,82 @@
+.about {
+    padding-top: 130px;
+    div {
+        color: #000;
+    }
+
+    &__photo {
+        img {
+            width: 400px;
+            height: 600px;
+        }
+    }
+
+    &__wrapper {
+        display: flex;
+        flex-direction: row;
+    }
+
+    &__text {
+        padding-left: 70px;
+    }
+
+    &__subtitle {
+        position: relative;
+        margin-top: 5px;
+        margin-left: 15px;
+        color: black;
+        @include before_circle;
+        &:before {
+            top: -5px;
+            left: -15px;
+        }
+    }
+
+    &__title {
+        margin-top: 10px;
+        color: black;
+        @include after_line;
+        &:after {
+            margin-top: 10px;
+        }
+    }
+
+    &__descr {
+        color: black;
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    &-skills__wrapper {
+        display: flex;
+        flex-direction: row;
+        padding-top: 40px;
+        img {
+            margin-left: 7px;
+            margin-top: 7px;
+            width: 25px;
+            height: 23px;
+        }
+    }
+
+    &-skill__wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        max-width: 260px;
+        @include before_circle;
+        &:before {
+            top: 0px;
+            left: 0px;
+        }
+    }
+
+    &-skill {
+        margin-left: 25px;
+        &__descr {
+            margin-top: 10px;
+            font-weight: 400;
+            font-size: 12px;
+        }
+    }
+}
