@@ -92,8 +92,11 @@
             @include before_circle;
             img {
                 position: absolute;
+                left: -5px;
+                top: 6px;
+            }
+            .resume__item-image_one {
                 left: -1px;
-                top: 5px;
             }
         }
         &-location {
