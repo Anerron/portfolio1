@@ -6,13 +6,13 @@
     height: 340px;
     z-index: 3;
     top: 230px;
-    left: 50px;
+    left: 20px;
     align-items: center;
 
     &__divider {
         height: 70px;
         width: 2px;
-        background-color: white;
+        background-color: black;
     }
 
     &__text {
@@ -23,11 +23,12 @@
             display: block;
             height: 25px;
             transform: rotate(-90deg) translate(-30px, -3px);
+            color: black;
         }
     }
 
     img {
-        filter: invert(1);
+        filter: invert(0);
         transform: rotate(-90deg);
     }
 }
