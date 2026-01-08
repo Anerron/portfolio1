@@ -4,27 +4,6 @@
         color: black;
     }
 
-    &__title {
-        position: relative;
-        color: #000;
-        text-align: center;
-        @include before_circle;
-        &:before {
-            top: -4px;
-            left: 50%;
-            transform: translateX(-50%);
-        }
-    }
-
-    &__subtitle {
-        color: #000;
-        text-align: center;
-        @include after_line;
-        &:after {
-            margin: 25px auto 0 auto;
-        }
-    }
-
     &__wrapper {
         padding: 60px 65px 0px 65px;
         display: grid;
