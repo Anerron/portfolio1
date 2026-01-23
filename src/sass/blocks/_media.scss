@@ -1,0 +1,218 @@
+@media (max-width: 1400px) {
+    .sidepanel {
+        display: none;
+    }
+}
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+    
+    .about {
+        &-skill__wrapper {
+            max-width: 230px;
+        }
+        &__photo {
+            img {
+                height: 720px;
+                object-fit: cover;
+            }
+        }
+    }
+
+    .resume {
+        &__wrapper {
+            grid-template-columns: repeat(2, 325px);
+        }
+    }
+
+    .portfolio {
+        &__grid {
+            grid-template-columns: repeat(auto-fit, 280px);
+            grid-auto-rows: 280px;
+            justify-content: space-around;
+            row-gap: 35px;
+        }
+        &__item {
+            &_horizontal {
+                grid-row: unset;
+                grid-column: unset;
+                img {
+                    object-fit: cover;
+                    height: 100%;
+                }
+            }
+            &_vertical {
+                grid-row: unset;
+                grid-column: unset ;
+                img {
+                    max-height: 100%;
+                    object-fit: cover;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+    .about {
+        &-skill__wrapper {
+            max-width: 160px;
+        }
+        &-skill__title {
+            font-size: 13px;
+        }
+        &-skill__descr {
+            font-size: 13px;
+        }
+        &__photo {
+            img {
+                width: 300px;
+                height: 860px;
+            }
+        }
+    }
+    .resume {
+        &__wrapper {
+            padding: 65px 0 0 0;
+            column-gap: 85px;
+        }
+    }
+    .skills {
+        &__item-icon {
+            max-width: 100px;
+            img {
+                max-width: 100%;
+            }
+        }
+        &__grid_one {
+            grid-template: repeat(3, 340px) / repeat(3, 1fr);
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 540px;
+    } 
+    
+    .menu {
+        &__block {
+            padding-top: 75px;
+        }
+        &__social {
+            bottom: 50px;
+        }
+    }
+    
+    .promo {
+        &__subtitle {
+            font-size: 26px;
+        }
+        &__title {
+            font-size: 54px;
+        }
+    }
+
+    .about {
+        &__photo {
+            img {
+                height: 1212px;
+            }
+        }
+        &-skill__wrapper {
+            max-width: 170px;
+        }
+    }
+
+    .resume {
+        &__wrapper {
+            grid-template-columns: repeat(2, 225px);;
+        }
+    }
+
+    .skills {
+        &__grid_one {
+            grid-template: repeat(4, 340px) / repeat(2, 1fr);
+        }
+        &__grid_two {
+            grid-template: repeat(6, 70px) / none;
+        }
+    }
+
+    .portfolio {
+        padding-top: 40px;
+    }
+}
+
+@media (max-width: 567px) {
+    .container {
+        max-width: 100%;
+        padding: 0 10px;
+    }   
+    .promo {
+        &__subtitle {
+            font-size: 20px;
+        }
+        &__title {
+            font-size: 36px;
+            line-height: 1.2;
+        }
+        &__buttons {
+            margin-top: 30px;
+        }
+        .hamburger {
+            right: 20px;
+        }
+    }
+
+    .menu {
+        &__block {
+            width: 250px;
+            padding-left: 20px;
+        }
+    }
+
+    .about {
+        padding-top: 50px;
+        &__wrapper {
+            flex-direction: column;
+        }
+        &__text {
+            padding-left: 0;
+            margin-top: 25px;
+        }
+        &__title {
+            font-size: 35px;
+        }
+        &__photo {
+            img {
+                height: 100%;
+                width: 100%;
+            }
+        }
+        &-skills__wrapper {
+            flex-direction: column;
+        }
+        &-skill__wrapper {
+            max-width: 80%;
+        }
+    }
+    .resume {
+        &__wrapper {
+            grid-template-columns: none;
+        }
+        .title_fz36 {
+            font-size: 30px;
+        }
+    }
+    .skills {
+        &__grid_one {
+            grid-template: repeat(7, auto) / none;
+        }
+    }
+}
