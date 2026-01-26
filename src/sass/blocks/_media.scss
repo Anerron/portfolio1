@@ -53,6 +53,23 @@
             }
         }
     }
+
+    .contacts {
+        &__grid {
+            padding: 0;
+            justify-content: start;
+            grid-template-columns: 350px 500px;
+            gap: 30px;
+        }
+        &__photo {
+            img {
+                object-fit: cover;
+            }
+        }
+        &__form {
+            column-gap: 10px;
+        }
+    }
 }
 
 @media (max-width: 992px) {
@@ -91,6 +108,26 @@
         }
         &__grid_one {
             grid-template: repeat(3, 340px) / repeat(3, 1fr);
+        }
+    }
+    .price {
+        padding-top: 40px;
+        .container {
+            padding: 0px;
+        }
+    }
+    .contacts {
+        &__grid {
+            grid-template-columns: 300px 400px;
+        }
+        &__form  {
+            grid-template-columns: 200px 200px;
+        }
+        &__button {
+            font-size: 14px;
+        }
+        span {
+            font-size: 14px;
         }
     }
 }
@@ -146,6 +183,34 @@
 
     .portfolio {
         padding-top: 40px;
+    }
+
+    .price {
+        &__grid {
+            grid-template-columns: repeat(auto-fit, 320px);
+            justify-content: center;
+            row-gap: 90px;
+            &-col {
+                row-gap: 20px;
+            }
+        }
+        &__item {
+            grid-template: repeat(2, auto) / repeat(2, 1fr);
+        }        
+    }
+
+    .contacts {
+        &__grid {
+            grid-template-columns: 500px;
+        }
+        &__photo {
+            display: none;
+        }
+        &__form {
+            grid-template-columns: 250px 250px;
+            gap: 30px;
+            justify-content: start;
+        }
     }
 }
 
@@ -213,6 +278,55 @@
     .skills {
         &__grid_one {
             grid-template: repeat(7, auto) / none;
+        }
+    }
+    .price {
+        &__grid {
+            grid-template-columns: repeat(1, 260px);
+            row-gap: 120px;
+        }
+        &__item {
+            grid-template-columns: repeat(2, 130px);
+        }
+    }
+    .contacts {
+        padding: 40px 0 40px 0;
+        &__grid {
+            grid-template: 1fr / 1fr;
+        }
+        &__form {
+            grid-template: 45px 45px 190px auto / 1fr;
+        }
+        &__subtitle {
+            font-size: 26px;
+        }
+        &__input_first {
+            grid-row: 1 / 2;
+            min-width: 100%;
+        }
+        &__input_second {
+            grid-row: 2 / 3;
+            min-width: 100%;
+        }
+        &__textarea {
+            grid-row: 3 / 4;
+            grid-column: 1 / 2;
+            min-width: 100%;
+        }
+        &__triggers {
+            grid-column: 1 / 2;
+            grid-template: 45px 45px / 219px;
+            justify-content: center;
+            gap: 30px;
+            
+        }
+        &__policy {
+            grid-row: 1 / 2;
+            text-align: center;
+        }
+        &__button {
+            grid-row: 2 / 3;
+            justify-self: center;
         }
     }
 }
